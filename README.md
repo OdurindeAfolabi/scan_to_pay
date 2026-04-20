@@ -217,3 +217,4 @@ This package ships all of that behind a single `ScanToPayLauncher.push(...)` cal
 ## License
 
 [MIT](LICENSE)
+# scan_to_pay
