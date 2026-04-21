@@ -5,9 +5,8 @@ import 'bank_info.dart';
 /// Final payload the SDK hands back to the host app after the scanner
 /// confirms an account number.
 ///
-/// Mirrors the production shape used in Blayzz_Pay and PremiumMobile,
-/// plus first-class debug fields (confidence, raw OCR text) so host apps
-/// can feed their own analytics.
+/// Production-oriented scan payload shape, plus first-class debug fields
+/// (confidence, raw OCR text) so host apps can feed their own analytics.
 @immutable
 class ScanResult {
   const ScanResult({

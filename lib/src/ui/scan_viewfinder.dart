@@ -21,8 +21,7 @@ class ScanViewfinderState {
 }
 
 /// Default viewfinder widget: vignette + rounded-rect frame + corner
-/// brackets + animated scan line + lock checkmark. Matches the
-/// Blayzz_Pay / PremiumMobile look.
+/// brackets + animated scan line + lock checkmark.
 class ScanViewfinder extends StatelessWidget {
   const ScanViewfinder({
     super.key,

@@ -20,10 +20,9 @@ class BankEntry {
   final String? code;
 }
 
-/// Built-in Nigerian bank list extracted from the Blayzz_Pay /
-/// PremiumMobile scan-to-pay production flows. This list is a best
-/// effort and intentionally conservative — host apps that need an
-/// authoritative list should wire in a [RemoteBankResolver].
+/// Built-in Nigerian bank list for default fuzzy resolution.
+/// This list is best effort and intentionally conservative — host apps
+/// that need an authoritative list should wire in a [RemoteBankResolver].
 const List<BankEntry> kDefaultNigerianBanks = <BankEntry>[
   BankEntry(
       displayName: 'Access Bank',

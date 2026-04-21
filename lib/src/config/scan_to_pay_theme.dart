@@ -20,7 +20,7 @@ typedef AccountSheetBuilder = Widget Function(
 });
 
 /// Visual contract the host app signs. Every field has a sensible
-/// default that matches the Blayzz_Pay / PremiumMobile production look.
+/// default based on a production scanner look.
 @immutable
 class ScanToPayTheme {
   const ScanToPayTheme({

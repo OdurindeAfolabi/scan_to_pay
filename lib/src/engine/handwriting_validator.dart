@@ -16,8 +16,7 @@ class HandwritingValidationResult {
   final bool isReliable;
 }
 
-/// Port of the `_HandwritingValidator` used in Blayzz_Pay's
-/// `optimized_scanner_screen` and PremiumMobile's `ScanToPayScannerScreen`.
+/// Confidence gate for OCR frames.
 ///
 /// Assigns a synthetic confidence (`0.6`) to each element (ML Kit does
 /// not always expose per-element confidence), then flags the frame

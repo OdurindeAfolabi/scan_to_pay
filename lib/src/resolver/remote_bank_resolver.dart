@@ -9,14 +9,13 @@ import 'bank_resolver.dart';
 /// Signature for parsing a remote JSON response into a list of [BankInfo].
 ///
 /// The default parser expects a JSON array of objects with `name` and
-/// optional `code`, but host apps can provide anything (e.g. the
-/// PremiumMobile `GetBanksCall` shape with `bankName` / `bankCode`).
+/// optional `code`, but host apps can provide any response shape
+/// (for example, `bankName` / `bankCode` keys).
 typedef RemoteBankParser = List<BankInfo> Function(dynamic decodedBody);
 
-/// HTTP-backed resolver modeled after PremiumMobile's `ScanBankService`:
-/// prefetches once, caches in memory, resolves by searching the cached
-/// list against the OCR text with the same fuzzy strategy used by
-/// [DefaultNigerianBankResolver].
+/// HTTP-backed resolver that prefetches once, caches in memory, and
+/// resolves by searching the cached list against OCR text with the same
+/// fuzzy strategy used by [DefaultNigerianBankResolver].
 class RemoteBankResolver extends BankResolver {
   RemoteBankResolver({
     required this.uri,

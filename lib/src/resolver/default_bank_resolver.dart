@@ -3,9 +3,7 @@ import '../model/bank_info.dart';
 import 'bank_resolver.dart';
 
 /// Zero-network resolver that inspects the raw OCR text against a
-/// built-in Nigerian bank list. Uses the same fuzzy strategy as the
-/// Blayzz_Pay `SmartScanService.extractBankName` and PremiumMobile
-/// `ScanBankService.findByName`:
+/// built-in Nigerian bank list. Uses a fuzzy matching strategy:
 ///
 /// 1. Upper-case search
 /// 2. `|`→`I` and `0`→`O` transliteration (OCR digit/letter confusions)

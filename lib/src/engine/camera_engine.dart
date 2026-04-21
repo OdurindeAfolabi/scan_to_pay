@@ -6,10 +6,9 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show Size;
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 
-/// Thin wrapper around [CameraController] that encapsulates the
-/// NV21/BGRA8888 + sensor-orientation handling the Blayzz_Pay and
-/// PremiumMobile scanners duplicate, and exposes the minimal surface
-/// [ScanOrchestrator] needs.
+/// Thin wrapper around [CameraController] that encapsulates
+/// NV21/BGRA8888 + sensor-orientation handling and exposes the minimal
+/// surface [ScanOrchestrator] needs.
 class CameraEngine {
   CameraEngine({this.focusRefreshInterval = const Duration(seconds: 2)});
 

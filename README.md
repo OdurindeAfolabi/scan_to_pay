@@ -2,7 +2,7 @@
 
 Reusable Flutter SDK for **scan-to-pay**: point a camera at a written/printed account number, get back a confirmed `ScanResult` (account number + bank + confidence) ready for your transfer flow.
 
-This package is extracted from the production scan-to-pay implementations shipped in [Blayzz_Pay](https://github.com/odurindeafolabi) (optimized scanner) and [Premium Mobile](https://github.com/odurindeafolabi). Same OCR pipeline, same multi-frame confirmation, same fuzzy bank matching — now as a **one-widget drop-in** any Flutter app can integrate.
+This package packages a production-proven scan-to-pay architecture with a mature OCR pipeline, multi-frame confirmation, and fuzzy bank matching — now as a **one-widget drop-in** any Flutter app can integrate.
 
 - **Zero shared state.** The SDK never decides what happens next; it hands you a `ScanResult` and your app takes it from there.
 - **Themeable end-to-end.** Accent color, fonts, and full widget slots for the viewfinder and confirmation sheet.
@@ -217,4 +217,3 @@ This package ships all of that behind a single `ScanToPayLauncher.push(...)` cal
 ## License
 
 [MIT](LICENSE)
-# scan_to_pay

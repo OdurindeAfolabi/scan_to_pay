@@ -1,8 +1,6 @@
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 
-/// NUBAN-style account-number extractor that mirrors the production
-/// `SmartScanService.extractAccountNumber` used in Blayzz_Pay and
-/// PremiumMobile.
+/// NUBAN-style account-number extractor for scan-to-pay OCR pipelines.
 ///
 /// Pipeline:
 ///   1. Tiered cleaning of the full OCR text (light → moderate → transliterate)

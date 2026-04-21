@@ -64,8 +64,7 @@ class ScanFailed extends ScanOrchestrationState {
   final Object error;
 }
 
-/// Pure-Dart engine that mirrors the logic in
-/// `OptimizedScannerScreen` and PremiumMobile's `ScanToPayScannerScreen`.
+/// Pure-Dart engine for scan-to-pay orchestration.
 ///
 /// No `BuildContext`, no `setState`. Everything flows through
 /// [states] so the UI can be a thin `StreamBuilder`.

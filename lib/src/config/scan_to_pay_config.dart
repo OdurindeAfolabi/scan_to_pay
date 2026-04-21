@@ -22,8 +22,7 @@ typedef ScanToPayErrorHandler = void Function(Object error, StackTrace stackTrac
 /// The single configuration object every host app constructs to drive
 /// the SDK.
 ///
-/// Defaults mirror the production values used in the Blayzz_Pay
-/// `optimized_scanner_screen` and the PremiumMobile `ScanToPayScannerScreen`
+/// Defaults mirror a production scan-to-pay configuration
 /// (600 ms throttle, 3 required confirmations, gallery enabled, etc.).
 @immutable
 class ScanToPayConfig {
